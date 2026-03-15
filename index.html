@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Bau Cua Analyzer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Bau Cua Signal Analyzer</h1>
+
+<div class="buttons">
+<button onclick="add('Deer')">🦌 Deer</button>
+<button onclick="add('Gourd')">🍐 Gourd</button>
+<button onclick="add('Rooster')">🐓 Rooster</button>
+<button onclick="add('Fish')">🐟 Fish</button>
+<button onclick="add('Crab')">🦀 Crab</button>
+<button onclick="add('Shrimp')">🦐 Shrimp</button>
+</div>
+
+<br>
+
+<button onclick="analyze()">ANALYZE</button>
+<button onclick="reset()">RESET</button>
+
+<div id="history"></div>
+<div id="stats"></div>
+<div id="signal"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
